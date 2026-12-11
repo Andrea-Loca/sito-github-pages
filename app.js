@@ -1,7 +1,14 @@
+const statoRete = document.getElementById('stato-rete');
+const btnAzione = document.getElementById('btn-azione');
+
 function aggiornaStatoConnessione() {
-    statoRete.textContent = navigator.onLine
-        ? 'Connessione attiva (online)'
-        : 'Modalita offline (risorse servite dalla cache)';
+    if (navigator.onLine) {
+        statoRete.textContent = 'Connessione attiva (online)';
+        statoRete.classList.remove('offline');
+    } else {
+        statoRete.textContent = 'Modalità offline (risorse servite dalla cache)';
+        statoRete.classList.add('offline');
+    }
 }
 
 btnAzione.addEventListener('click', () => {
