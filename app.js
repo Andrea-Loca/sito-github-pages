@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 const statoRete = document.getElementById('stato-rete');
 const btnAzione = document.getElementById('btn-azione');
 
+=======
+const btnSaluto = document.getElementById('btn-saluto');
+const messaggio = document.getElementById('messaggio');
+
+btnSaluto.addEventListener('click', () => {
+    messaggio.textContent = 'Aggiornamento eseguito nel browser via JavaScript!';
+});
+>>>>>>> 8aca2f0ec49ddc8d38f93442be3a279781cb35d4
 function aggiornaStatoConnessione() {
     if (navigator.onLine) {
         statoRete.textContent = 'Connessione attiva (online)';
